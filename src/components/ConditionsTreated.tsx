@@ -15,7 +15,7 @@ const conditions = [
 ];
 
   return (
-    <section className="bg-gradient-to-b from-green-50 to-white py-20">
+    <section className="bg-gradient-to-b from-blue-50 to-white py-20">
       <div className="container max-w-8xl mx-auto px-5 2xl:px-0">
         
         {/* Seksioni i Header-it */}
@@ -26,7 +26,7 @@ const conditions = [
                 icon="mdi:medical-bag"
                 width={22}
                 height={22}
-                className="text-green-600"
+                className="text-blue-600"
               />
             </span>
             <p className="text-base font-semibold text-dark/75">
@@ -46,8 +46,8 @@ const conditions = [
           {conditions.map((condition, idx) => (
             <div
               key={idx}
-              className="bg-white rounded-xl p-6 text-green-800 font-medium shadow-md border border-green-100 
-              hover:shadow-xl hover:border-green-300 transition-all duration-300 ease-out text-center"
+              className="bg-white rounded-xl p-6 text-blue-800 font-medium shadow-md border border-blue-100 
+              hover:shadow-xl hover:border-blue-300 transition-all duration-300 ease-out text-center"
             >
               {condition}
             </div>

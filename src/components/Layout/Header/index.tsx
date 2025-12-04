@@ -90,7 +90,7 @@ const Header: React.FC = () => {
             {/* <LanguageSwitcher/> */}
    <div className="flex gap-4">
               <Link 
-                href="https://www.facebook.com/share/1BRCWLGMpf/?mibextid=wwXIfr" 
+                href="https://www.facebook.com" 
                 target="_blank" 
                 rel="noopener noreferrer"
                 className="group p-3 bg-white/10 rounded-full transition-all duration-300 hover:bg-blue-600 hover:scale-110 hover:shadow-lg hover:-translate-y-1"
@@ -103,7 +103,7 @@ const Header: React.FC = () => {
                 />
               </Link>
               <Link 
-                href="https://www.instagram.com/fizioterapi.biocenter?igsh=azFxMnlyNnp6Z25k&utm_source=qr" 
+                href="https://www.instagram.com/" 
                 target="_blank" 
                 rel="noopener noreferrer"
                 className="group p-3 bg-white/10 rounded-full transition-all duration-300 hover:bg-gradient-to-r hover:from-purple-600 hover:via-pink-600 hover:to-orange-500 hover:scale-110 hover:shadow-lg hover:-translate-y-1"
@@ -116,7 +116,7 @@ const Header: React.FC = () => {
                 />
               </Link>
               <Link 
-                href="https://www.tiktok.com/@physiotherapy_biocenter?_t=ZM-903Tw6n8gYN&_r=1" 
+                href="https://www.tiktok.com" 
                 target="_blank" 
                 rel="noopener noreferrer"
                 className="group p-3 bg-white/10 rounded-full transition-all duration-300 hover:bg-black hover:scale-110 hover:shadow-lg hover:-translate-y-1"
@@ -132,19 +132,19 @@ const Header: React.FC = () => {
             <div className={`hidden md:block`}>
 <div
   onClick={() => {
-    const phoneNumber = '+38344468100';
+    const phoneNumber = '+38344123123';
     window.location.href = `tel:${phoneNumber}`;
   }}
   className={`cursor-pointer text-base text-inherit flex items-center gap-2 border-r pr-6 ${
     isHomepage
       ? sticky
-        ? 'text-dark dark:text-dark hover:text-primary border-dark dark:border-white'
-        : 'text-dark hover:text-primary'
-      : 'text-dark hover:text-primary'
+        ? 'text-dark dark:text-dark hover:text-blue-600 border-dark dark:border-white'
+        : 'text-dark hover:text-blue-600'
+      : 'text-dark hover:text-blue-600'
   }`}
 >
   <Icon icon={'ph:phone-bold'} width={24} height={24} />
-  +383 44 468 100
+  +383 44 123 123
 </div>
 
 
@@ -158,9 +158,9 @@ const Header: React.FC = () => {
                 onClick={() => setNavbarOpen(!navbarOpen)}
                 className={`flex items-center gap-3 p-2 sm:px-5 sm:py-3 rounded-full font-semibold hover:cursor-pointer border ${isHomepage
                   ? sticky
-                    ? 'text-white bg-green-300 dark:bg-white dark:text-dark dark:hover:text-white dark:hover:bg-dark hover:text-dark hover:bg-white border-none dark:border-none'
+                    ? 'text-white bg-blue-300 dark:bg-white dark:text-dark dark:hover:text-white dark:hover:bg-dark hover:text-dark hover:bg-white border-none dark:border-none'
                     : 'text-dark bg-white dark:text-dark hover:bg-transparent hover:text-white border-none'
-                  : 'bg-green-500 text-white hover:bg-transparent hover:text-dark dark:bg-white dark:text-dark dark:hover:bg-transparent dark:hover:text-white duration-300'
+                  : 'bg-blue-500 text-white hover:bg-transparent hover:text-dark dark:bg-white dark:text-dark dark:hover:bg-transparent dark:hover:text-white duration-300'
                   }`}
                 aria-label='Toggle mobile menu'>
                 <span>
@@ -181,7 +181,7 @@ const Header: React.FC = () => {
 
       <div
         ref={sideMenuRef}
-        className={`fixed top-0 right-0 h-full w-full bg-green-300 shadow-lg transition-transform duration-300 max-w-2xl ${navbarOpen ? 'translate-x-0' : 'translate-x-full'} z-50 px-20 overflow-auto no-scrollbar`}
+        className={`fixed top-0 right-0 h-full w-full bg-blue-300 shadow-lg transition-transform duration-300 max-w-2xl ${navbarOpen ? 'translate-x-0' : 'translate-x-full'} z-50 px-20 overflow-auto no-scrollbar`}
       >
         <div className="flex flex-col h-full justify-between">
           <div className="">
@@ -227,24 +227,24 @@ const Header: React.FC = () => {
             <p className='text-base sm:text-xm font-normal text-white/40'>
               Contact
             </p>
-            <Link href="#" className='text-base sm:text-xm font-medium text-inherit hover:text-primary'>
-fizioterapiabiocenter@gmail.com
+            <Link href="#" className='text-base sm:text-xm font-medium text-inherit hover:text-white'>
+physio@gmail.com
             </Link>
 <div
   onClick={() => {
-    const phoneNumber = '+38344468100';
+    const phoneNumber = '+38344879290';
     window.location.href = `tel:${phoneNumber}`;
   }}
   className={`cursor-pointer text-base text-inherit flex items-center gap-2 border-r pr-6 ${
     isHomepage
       ? sticky
-        ? 'text-dark dark:text-dark hover:text-primary border-dark dark:border-white'
-        : 'text-dark hover:text-primary'
-      : 'text-dark hover:text-primary'
+        ? 'text-dark dark:text-dark hover:text-white border-dark dark:border-white'
+        : 'text-dark hover:text-white'
+      : 'text-dark hover:text-white'
   }`}
 >
   <Icon icon={'ph:phone-bold'} width={24} height={24} />
-  +383 44 468 100
+  +383 44 879 290
 </div>
 
 

@@ -17,8 +17,8 @@ export default function Home() {
       <Hero />
       <Services />
       <AboutAndBenefits/>
-      <ConditionsTreated/>
-      <ClinicTour/>
+      {/* <ConditionsTreated/>
+      <ClinicTour/> */}
       <FAQ />
       <ContactUs/>
     </main>

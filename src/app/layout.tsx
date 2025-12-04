@@ -11,39 +11,63 @@ import { LanguageProvider } from '@/contexts/LanguageContext'
 const font = Bricolage_Grotesque({ subsets: ["latin"] });
 
 export const metadata: Metadata = {
-  title: "Fizioterapi në Prishtinë | BioCenter KS – Fizioterapeutë Profesionalë",
+  title: "Reactive Physio Clinic - Fizioterapi & Rehabilitim në Prishtinë",
   description:
-    "BioCenter KS ofron terapi fizike, rehabilitim sportiv dhe kujdes profesional në Prishtinë. Rezervo tani një seancë me fizioterapeutët tanë të kualifikuar.",
+    "Reactive Physio Clinic ofron shërbime moderne fizioterapie, rehabilitim sportiv dhe trajtime personalizuese në Prishtinë. Specializëm në trajtimin e dhimbshërive muskuloskeletale.",
   keywords: [
     "fizioterapi",
     "fizioterapeut Prishtinë",
     "rehabilitim sportiv",
-    "terapi fizike",
     "fizioterapi në Kosovë",
-    "fizioterapi BioCenter KS",
+    "Reactive Physio Clinic",
+    "terapi manuale",
+    "dhimbje shpine",
+    "rehabilitim pas operacionit",
+    "fizioterapi sportive",
+    "osteopati",
   ],
   openGraph: {
-    title: "BioCenter KS – Fizioterapi dhe Rehabilitim në Prishtinë",
+    title: "Reactive Physio Clinic - Qendra e Fizioterapisë në Prishtinë",
     description:
-      "Klinikë profesionale fizioterapie në Prishtinë. Ne ofrojmë terapi për dhimbje shpine, rehabilitim pas operacionit, terapi sportive dhe më shumë.",
-    url: "https://www.biocenter-ks.com",
-    siteName: "BioCenter KS",
+      "Klinikë moderne fizioterapie me qasje shkencore. Ofrojmë terapi manuale, rehabilitim sportiv, trajtime posturale dhe programe personalizuese për shëndetin tuaj muskuloskeletal.",
+    url: "https://www.reactivephysio.com",
+    siteName: "Reactive Physio Clinic",
     images: [
       {
-        url: "https://www.biocenter-ks.com/physio.png",
-        width: 800,
-        height: 600,
-        alt: "BioCenter KS Logo",
+        url: "https://www.reactivephysio.com/og-image.jpg",
+        width: 1200,
+        height: 630,
+        alt: "Reactive Physio Clinic - Fizioterapi & Rehabilitim",
       },
     ],
     locale: "sq_AL",
     type: "website",
   },
+  twitter: {
+    card: "summary_large_image",
+    title: "Reactive Physio Clinic - Fizioterapi në Prishtinë",
+    description: "Klinikë moderne fizioterapie me qasje shkencore dhe rezultate të verifikuara",
+    images: ["https://www.reactivephysio.com/twitter-image.jpg"],
+  },
   alternates: {
-    canonical: "https://www.biocenter-ks.com",
+    canonical: "https://www.reactivephysio.com",
+  },
+  robots: {
+    index: true,
+    follow: true,
+    googleBot: {
+      index: true,
+      follow: true,
+      'max-video-preview': -1,
+      'max-image-preview': 'large',
+      'max-snippet': -1,
+    },
+  },
+  verification: {
+    google: "GOOGLE_VERIFICATION_CODE_HERE",
+    yandex: "YANDEX_VERIFICATION_CODE_HERE",
   },
 };
-
 
 export default function RootLayout({
   children,
@@ -53,43 +77,104 @@ export default function RootLayout({
   session: any
 }>) {
   return (
-<html lang='sq'>
-           <head>
+    <html lang='sq'>
+      <head>
         <script
           type="application/ld+json"
           dangerouslySetInnerHTML={{
             __html: JSON.stringify({
               "@context": "https://schema.org",
-              "@type": "Physiotherapy",
-              name: "BioCenter KS",
-              image: "https://www.biocenter-ks.com/logo.png",
-              address: {
+              "@type": "MedicalClinic",
+              "name": "Reactive Physio Clinic",
+              "description": "Klinikë moderne fizioterapie dhe rehabilitimi në Prishtinë, specializuar në trajtime muskuloskeletale dhe rehabilitim sportiv.",
+              "image": "https://www.reactivephysio.com/logo.png",
+              "@id": "https://www.reactivephysio.com",
+              "url": "https://www.reactivephysio.com",
+              "telephone": "+38349123456",
+              "address": {
                 "@type": "PostalAddress",
-                streetAddress: "Rruga e Prishtinës",
-                addressLocality: "Prishtinë",
-                addressCountry: "Kosovo",
+                "streetAddress": "Rruga e Dëshmorëve",
+                "addressLocality": "Prishtinë",
+                "postalCode": "10000",
+                "addressCountry": "XK"
               },
-              telephone: "+38344468100",
-              url: "https://www.biocenter-ks.com",
-              openingHours: "Mo-Fr 12:00-20:00",
+              "geo": {
+                "@type": "GeoCoordinates",
+                "latitude": 42.6629,
+                "longitude": 21.1655
+              },
+              "openingHoursSpecification": [
+                {
+                  "@type": "OpeningHoursSpecification",
+                  "dayOfWeek": [
+                    "Monday",
+                    "Tuesday",
+                    "Wednesday",
+                    "Thursday",
+                    "Friday"
+                  ],
+                  "opens": "08:00",
+                  "closes": "20:00"
+                },
+                {
+                  "@type": "OpeningHoursSpecification",
+                  "dayOfWeek": "Saturday",
+                  "opens": "09:00",
+                  "closes": "15:00"
+                }
+              ],
+              "sameAs": [
+                "https://www.facebook.com/ReactivePhysioClinic",
+                "https://www.instagram.com/reactivephysioclinic"
+              ],
+              "priceRange": "$$",
+              "medicalSpecialty": [
+                "Physiotherapy",
+                "Sports medicine",
+                "Rehabilitation"
+              ],
+              "service": [
+                {
+                  "@type": "MedicalProcedure",
+                  "name": "Terapi Manuale"
+                },
+                {
+                  "@type": "MedicalProcedure",
+                  "name": "Rehabilitim Sportiv"
+                },
+                {
+                  "@type": "MedicalProcedure",
+                  "name": "Trajtim Postural"
+                }
+              ]
             }),
           }}
         />
+        <link rel="icon" href="/favicon.ico" />
+        <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png" />
+        <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png" />
+        <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png" />
+        <link rel="manifest" href="/site.webmanifest" />
+        <meta name="theme-color" content="#3b82f6" />
       </head>
       <LanguageProvider>
-      <body className={`${font.className} bg-white dark:bg-black antialiased`}>
-        <NextTopLoader color="#07be8a" />
-        <SessionProviderComp session={session}>
-          <ThemeProvider
-            attribute='class'
-            enableSystem={true}
-            defaultTheme='light'>
-            <Header />
-            {children}
-            <Footer />
-          </ThemeProvider>
-        </SessionProviderComp>
-      </body>
+        <body className={`${font.className} bg-white dark:bg-gray-900 antialiased`}>
+          <NextTopLoader color="#3b82f6" height={3} showSpinner={false} />
+          <SessionProviderComp session={session}>
+            <ThemeProvider
+              attribute='class'
+              enableSystem={true}
+              defaultTheme='light'
+              disableTransitionOnChange
+            >
+              <Header />
+              <main className="min-h-screen">
+                {children}
+              </main>
+              <Footer />
+            </ThemeProvider>
+          </SessionProviderComp>
+        </body>
       </LanguageProvider>
     </html>
   )

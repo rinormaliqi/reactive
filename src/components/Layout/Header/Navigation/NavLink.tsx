@@ -8,20 +8,21 @@ interface NavLinkProps {
   onClick: () => void;
 }
 
-const NavLink: React.FC<NavLinkProps> = ({ item, onClick }) => {
+const 
+NavLink: React.FC<NavLinkProps> = ({ item, onClick }) => {
   const path = usePathname()
   const itemLabelToPath = `/${item.label.toLowerCase().replace(/\s+/g, '-')}`
 
   const linkclasses = clsx(
-    'py-3 text-3xl sm:text-5xl font-medium text-white/40 rounded-full group-hover:text-primary',
+    'py-3 text-3xl sm:text-5xl font-medium text-white/40 rounded-full group-hover:text-white',
     {
-      '!text-primary': item.href === path,
-      'text-primary': path.startsWith(itemLabelToPath),
+      '!text-white': item.href === path,
+      'text-white': path.startsWith(itemLabelToPath),
     }
   )
 
   const liststyle = clsx(
-    'w-0 h-0.5 bg-primary transition-all duration-300',
+    'w-0 h-0.5 bg-white transition-all duration-300',
     {
       '!block w-6 mr-4': item.href === path,
       'block w-6': path.startsWith(itemLabelToPath),

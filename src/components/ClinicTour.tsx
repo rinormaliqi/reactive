@@ -10,7 +10,7 @@ const ClinicTour = () => {
   ];
 
   return (
-    <section className="bg-gradient-to-b from-green-50 to-white py-20">
+    <section className="bg-gradient-to-b from-blue-50 to-white py-20">
       <div className="container max-w-8xl mx-auto px-5 2xl:px-0">
         {/* Seksioni i Header-it */}
         <div className="mb-16 flex flex-col gap-3">
@@ -20,7 +20,7 @@ const ClinicTour = () => {
                 icon="mdi:hospital-building"
                 width={22}
                 height={22}
-                className="text-green-600"
+                className="text-blue-600"
               />
             </span>
             <p className="text-base font-semibold text-dark/75">

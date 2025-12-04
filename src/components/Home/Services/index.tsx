@@ -5,15 +5,15 @@ import Link from "next/link";
 
 const Categories = () => {
   return (
-    <section className="relative overflow-hidden bg-gradient-to-b from-green-50 via-gray-50 to-white py-12">
+    <section className="relative overflow-hidden bg-gradient-to-b from-blue-50 via-gray-50 to-white py-12">
       {/* Përmbajtja */}
       <div className="container max-w-8xl mx-auto px-5 2xl:px-0 relative z-10">
         <div className="grid grid-cols-1 lg:grid-cols-12 items-center gap-8 lg:gap-10">
           
           {/* Seksioni i Tekstit */}
           <div className="lg:col-span-6 col-span-12">
-            <p className="text-green-700 text-base font-semibold flex gap-2.5">
-              <Icon icon="mdi:medical-bag" className="text-2xl text-green-600" />
+            <p className="text-blue-700 text-base font-semibold flex gap-2.5">
+              <Icon icon="mdi:medical-bag" className="text-2xl text-blue-600" />
               Trajtimet Tona
             </p>
             <h2 className="text-3xl sm:text-4xl lg:text-[52px] mt-4 mb-3 font-medium leading-[1.2] text-gray-900">
@@ -21,16 +21,16 @@ const Categories = () => {
             </h2>
             <p className="text-gray-600 text-base sm:text-lg md:max-w-3/4 leading-relaxed">
               Ofrojmë programe trajtimi të personalizuara për të rivendosur lëvizshmërinë tuaj,
-              reduktuar dhimbjen dhe për t’ju ndihmuar të jetoni më mirë.
+              reduktuar dhimbjen dhe për tju ndihmuar të jetoni më mirë.
             </p>
             <button
-                 onClick={() => {
-      const section = document.getElementById('services');
-      if (section) {
-        section.scrollIntoView({ behavior: 'smooth' });
-      }
-    }}
-              className="py-3 px-6 sm:py-4 sm:px-8 bg-green-600 text-base block w-fit text-white rounded-full font-semibold mt-6 hover:bg-green-500 duration-300"
+              onClick={() => {
+                const section = document.getElementById('services');
+                if (section) {
+                  section.scrollIntoView({ behavior: 'smooth' });
+                }
+              }}
+              className="py-3 px-6 sm:py-4 sm:px-8 bg-blue-600 text-base block w-fit text-white rounded-full font-semibold mt-6 hover:bg-blue-500 duration-300"
             >
               Shiko të gjitha trajtimet
             </button>
@@ -54,7 +54,7 @@ const Categories = () => {
                 className="absolute w-full h-full bg-gradient-to-b from-black/0 to-black/80 top-full flex flex-col justify-between p-6 sm:p-10 group-hover:top-0 duration-500"
               >
                 <div className="flex justify-end">
-                  <div className="bg-white text-green-700 rounded-full w-fit p-4">
+                  <div className="bg-white text-blue-700 rounded-full w-fit p-4">
                     <Icon icon="ph:arrow-right" width={24} height={24} />
                   </div>
                 </div>
@@ -86,7 +86,7 @@ const Categories = () => {
                 className="absolute w-full h-full bg-gradient-to-b from-black/0 to-black/80 top-full flex flex-col justify-between p-6 sm:p-10 group-hover:top-0 duration-500"
               >
                 <div className="flex justify-end">
-                  <div className="bg-white text-green-700 rounded-full w-fit p-4">
+                  <div className="bg-white text-blue-700 rounded-full w-fit p-4">
                     <Icon icon="ph:arrow-right" width={24} height={24} />
                   </div>
                 </div>
@@ -121,7 +121,7 @@ const Categories = () => {
                   className="absolute w-full h-full bg-gradient-to-b from-black/0 to-black/80 top-full flex flex-col justify-between p-4 sm:p-6 group-hover:top-0 duration-500"
                 >
                   <div className="flex justify-end">
-                    <div className="bg-white text-green-700 rounded-full w-fit p-3 sm:p-4">
+                    <div className="bg-white text-blue-700 rounded-full w-fit p-3 sm:p-4">
                       <Icon icon="ph:arrow-right" width={20} height={20} />
                     </div>
                   </div>
@@ -151,7 +151,7 @@ const Categories = () => {
                   className="absolute w-full h-full bg-gradient-to-b from-black/0 to-black/80 top-full flex flex-col justify-between p-4 sm:p-6 group-hover:top-0 duration-500"
                 >
                   <div className="flex justify-end">
-                    <div className="bg-white text-green-700 rounded-full w-fit p-3 sm:p-4">
+                    <div className="bg-white text-blue-700 rounded-full w-fit p-3 sm:p-4">
                       <Icon icon="ph:arrow-right" width={20} height={20} />
                     </div>
                   </div>
@@ -174,4 +174,3 @@ const Categories = () => {
 };
 
 export default Categories;
-

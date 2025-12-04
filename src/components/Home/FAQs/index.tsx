@@ -9,7 +9,7 @@ import {
 
 const FAQ: React.FC = () => {
     return (
-        <section id='faqs' className="bg-gradient-to-b from-green-50 via-gray-50 to-white dark:from-[#4cb0a8]/20 dark:via-gray-800 dark:to-gray-900 py-16">
+        <section id='faqs' className="bg-gradient-to-b from-blue-50 via-gray-50 to-white dark:from-blue-900/20 dark:via-gray-800 dark:to-gray-900 py-16">
             <div className='container max-w-8xl mx-auto px-5 2xl:px-0'>
                 <div className="grid lg:grid-cols-2 gap-10 items-stretch">
                     
@@ -27,8 +27,8 @@ const FAQ: React.FC = () => {
 
                     {/* Përmbajtja Djathtas */}
                     <div className='lg:px-12 flex flex-col justify-center'>
-                        <p className="text-green-700 dark:text-green-300 text-base font-semibold flex gap-2">
-                            <Icon icon="mdi:medical-bag" className="text-2xl text-green-600 dark:text-green-400" />
+                        <p className="text-blue-700 dark:text-blue-300 text-base font-semibold flex gap-2">
+                            <Icon icon="mdi:medical-bag" className="text-2xl text-blue-600 dark:text-blue-400" />
                             Pyetjet e Bëra Shpesht
                         </p>
                         <h2 className='lg:text-52 text-40 leading-[1.2] font-medium text-dark dark:text-white mt-2'>
